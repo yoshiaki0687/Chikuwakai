@@ -299,6 +299,7 @@ allowfullscreen>
 </section>
     
 
+  <!--
 <section id="contact">
     <h2>お問い合わせ</h2>
 
@@ -313,6 +314,76 @@ momoudon611@gmail.com
 </p>
 
     <p>担当：栁 直宏</p>
+</section>
+-->
+
+
+<section id="contact">
+    <h2>お問い合わせ</h2>
+
+    <form action="https://formspree.io/f/xxxxxxxx"
+          method="POST"
+          class="contact-form">
+
+        <div class="form-row">
+            <label>お問い合わせ種別</label>
+            <select name="type">
+                <option value="">選択してください</option>
+                <option>見学希望</option>
+                <option>入会希望</option>
+                <option>体験参加</option>
+                <option>その他</option>
+            </select>
+        </div>
+
+        <div class="form-row">
+            <label>氏名 <span class="required">必須</span></label>
+            <input type="text" name="name" required>
+        </div>
+
+        <div class="form-row">
+            <label>フリガナ <span class="required">必須</span></label>
+            <input type="text" name="kana" required>
+        </div>
+
+        <div class="form-row">
+            <label>メールアドレス</label>
+            <input type="email" name="email"
+                   placeholder="sample@gmail.com">
+        </div>
+
+        <div class="form-row">
+            <label>性別</label>
+            <div class="radio-group">
+                <label>
+                    <input type="radio" name="gender" value="男性">
+                    男性
+                </label>
+
+                <label>
+                    <input type="radio" name="gender" value="女性">
+                    女性
+                </label>
+            </div>
+        </div>
+
+        <div class="form-row">
+            <label>メッセージ</label>
+            <textarea name="message" rows="6"></textarea>
+        </div>
+
+        <div class="form-row">
+            <label class="check-group">
+                <input type="checkbox" required>
+                個人情報保護方針に同意する
+            </label>
+        </div>
+
+        <button type="submit" class="submit-btn">
+            送信する
+        </button>
+
+    </form>
 </section>
 
 <footer>
